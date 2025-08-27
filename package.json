@@ -1,0 +1,41 @@
+{
+  "name": "@yedidya-dan/ai-con-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AI-Con: an MCP server that fetches & saves Iconify SVGs into an AI-Con/ folder for easy reuse.",
+  "bin": {
+    "ai-con-mcp": "bin/ai-con-mcp.js"
+  },
+  "files": [
+    "dist",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "tsx src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/server.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "iconify",
+    "icons",
+    "svg"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.5.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.4",
+    "@types/node": "^22.7.4"
+  }
+}
